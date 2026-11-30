@@ -7,7 +7,7 @@ export default function NavMenus() {
         <Link to="/">Home</Link>
       </li>
       <li>
-        <Link to="/beverage">Beverage</Link>
+        <Link to="/beverages">Beverages</Link>
       </li>
       <li>
         <Link to="/bakery">Bakery</Link>

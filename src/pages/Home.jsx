@@ -5,7 +5,7 @@ export default function Home() {
   // const defaultSize = "max-w-360 mx-auto p-5";
   return (
     <>
-      <section className="my-5 ">
+      <section className="">
         <Hero />
       </section>
       <section>

@@ -3,7 +3,7 @@ import NavMenus from "./NavMenus";
 export default function NavBottom() {
   return (
     <div className="bg-base-100">
-      <div className="navbar max-w-360 mx-auto p-5">
+      <div className="navbar max-w-360 mx-auto px-5">
         <div className="flex-1">
           <ul className="menu menu-horizontal px-1">
             <NavMenus />

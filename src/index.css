@@ -18,9 +18,6 @@
 }
 
 .swiper-slide {
-  text-align: center;
-  font-size: 14px;
-
   /* Center slide text vertically */
   display: flex;
   justify-content: center;

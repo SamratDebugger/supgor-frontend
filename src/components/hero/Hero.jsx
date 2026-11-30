@@ -10,7 +10,13 @@ import { Pagination } from "swiper/modules";
 import heroSliders from "../../../json/heroSlider.json";
 export default function Hero() {
   return (
-    <Swiper pagination={true} modules={[Pagination]} className="mySwiper">
+    <Swiper
+      pagination={{
+        clickable: true,
+      }}
+      modules={[Pagination]}
+      className="mySwiper"
+    >
       {heroSliders.map((heroSlider) => (
         <SwiperSlide key={heroSlider.id}>
           <div className=" relative">
